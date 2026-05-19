@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tacos King</title>
+  <meta name="description" content="Tacos King: tortillas frescas, vegetales picados, guacamole y combos taqueros.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+     
+
+      <div class="hero-buttons">
+        <a class="btn whatsapp" href="https://wa.me/5353739488" target="_blank">
+          WhatsApp
+        </a>
+
+        <a class="btn facebook" href="AQUI_VA_EL_LINK_DE_FACEBOOK" target="_blank">
+          Facebook
+        </a>
+
+        <a class="btn productos-btn" href="#productos">
+          Ver productos
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="productos" class="productos">
+      <h2>Productos</h2>
+
+      <div class="cards">
+
+        <article class="card"
+                 data-producto="Tortillas frescas"
+                 data-precio="300">
+          <img src="Tortillas de tacos.JPG" alt="Tortillas frescas">
+          <h3>Tortillas frescas</h3>
+          <p>Paquete de 10 tortillas listas para preparar tacos.</p>
+          <span>$300</span>
+          <button class="btn-pedir">Pedir este</button>
+        </article>
+
+        <article class="card"
+                 data-producto="Pedidos Grandes"
+                 data-precio="Consultar">
+          <img src="Pedidos Grandes.JPG" alt="Pedidos Grandes">
+          <h3>Paquetes familiares</h3>
+          <p>Paquetes grandes para pedidos y reuniones.</p>
+          <span>Consultar</span>
+          <button class="btn-pedir">Pedir este</button>
+        </article>
+
+        <article class="card"
+                data-producto="Pico de gallo"
+                data-precio="300">
+          <img src="Pico de gallo.JPG" alt="Pico de gallo">
+          <h3>Vegetales picados</h3>
+          <p>Vegetales frescos para rellenar tus tacos.</p>
+          <span>$300</span>
+          <button class="btn-pedir">Pedir este</button>
+        </article>
+
+        <article class="card"
+                 data-producto="Guacamole"
+                 data-precio="180">
+          <img src="Guacamole.JPG" alt="Guacamole casero">
+          <h3>Guacamole casero</h3>
+          <p>Guacamole listo para servir y acompañar.</p>
+          <span>$180</span>
+          <button class="btn-pedir">Pedir este</button>
+        </article>
+
+        <article class="card combo"
+                 data-producto="Combo taquero"
+                 data-precio="780">
+          <img src="Combos.png" alt="Combo taquero">
+          <h3>Combo taquero</h3>
+          <p>Tortillas, vegetales picados y guacamole.</p>
+          <span>$780</span>
+          <button class="btn-pedir">Pedir este</button>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="pedido">
+      <h2>Haz tu pedido</h2>
+
+      <p>
+        Recogida disponible y delivery según la zona.
+      </p>
+
+      <a class="btn whatsapp" href="https://wa.me/5353739488?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20Tacos%20King" target="_blank">
+        Ordenar por WhatsApp
+      </a>
+    </section>
+
+    <section class="producto-seleccionado">
+  <h2>Producto seleccionado</h2>
+  <p id="productoTexto">Todavía no has seleccionado ningún producto.</p>
+
+  <a id="pedidoWhatsApp" class="btn whatsapp" href="https://wa.me/5353739488" target="_blank">
+    Enviar pedido
+  </a>
+</section>
+
+  </main>
+
+  <footer>
+    <h3>Tacos King</h3>
+    <a 
+href="https://maps.google.com/?q=Luis+Estévez+59+Martí+e+Independencia"
+target="_blank"
+class="map-link"
+>
+Donde encontrarnos
+</a>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
