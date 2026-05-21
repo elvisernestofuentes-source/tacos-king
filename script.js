@@ -1,6 +1,5 @@
 const botonesPedir = document.querySelectorAll(".btn-pedir");
 const productoTexto = document.getElementById("productoTexto");
-const pedidoWhatsApp = document.getElementById("pedidoWhatsApp");
 
 let carrito = [];
 

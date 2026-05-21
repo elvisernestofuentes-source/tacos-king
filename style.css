@@ -58,8 +58,13 @@ body {
 }
 
 .productos-btn {
+  background: #d9d31e;
+  color: #faf9f9;
+}
+
+.servicios-btn {
   background: #ffcc33;
-  color: #2b1600;
+  color: #f83b07;
 }
 
 .btn:hover {
